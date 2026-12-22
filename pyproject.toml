@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mongoease"
+version = "0.1.0"
+description = "Tiny typed MongoDB models built on PyMongo and dataclasses"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Soheil" }]
+keywords = ["mongodb", "pymongo", "odm", "dataclass"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Topic :: Database",
+    "Typing :: Typed",
+]
+dependencies = ["pymongo>=4.6,<5"]
+
+[project.optional-dependencies]
+dev = ["pytest", "build", "twine"]
+
+[tool.hatch.build.targets.sdist]
+include = ["mongoease", "tests", "CHANGELOG.md"]
