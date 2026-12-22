@@ -5,6 +5,8 @@ Tiny typed MongoDB models built on PyMongo and dataclasses. No decorators, one d
 ```bash
 pip install mongoease
 ```
+**PyPI:** https://pypi.org/project/mongoease/  
+**GitHub:** https://github.com/MainSoheil/mongoease
 
 ## Quick start
 
